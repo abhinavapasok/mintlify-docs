@@ -54,20 +54,20 @@
               "product-guide/quotations",
               "product-guide/sales-orders",
               "product-guide/sales-invoices",
-              "untitled-page-2",
+              "product-guide/sales-returns",
               "product-guide/purchase-invoices",
               "product-guide/purchase-orders",
               "product-guide/returns",
               "product-guide/payments",
-              "untitled-page-3",
-              "untitled-page-4",
-              "untitled-page-5",
-              "untitled-page-7",
+              "product-guide/expenses",
+              "product-guide/pos",
+              "product-guide/staff",
+              "product-guide/saved-dashboards",
               "product-guide/reports-dashboards",
-              "untitled-page-8",
-              "untitled-page-9",
-              "untitled-page-10",
-              "untitled-page-11",
+              "product-guide/billing",
+              "product-guide/payment-accounts",
+              "product-guide/manage-users",
+              "product-guide/content-templates",
               "product-guide/settings-permissions"
             ]
           }
@@ -89,5 +89,52 @@
         ]
       }
     ]
-  }
+  },
+  "redirects": [
+    {
+      "source": "/untitled-page-2",
+      "destination": "/product-guide/sales-returns",
+      "permanent": true
+    },
+    {
+      "source": "/untitled-page-3",
+      "destination": "/product-guide/expenses",
+      "permanent": true
+    },
+    {
+      "source": "/untitled-page-4",
+      "destination": "/product-guide/pos",
+      "permanent": true
+    },
+    {
+      "source": "/untitled-page-5",
+      "destination": "/product-guide/staff",
+      "permanent": true
+    },
+    {
+      "source": "/untitled-page-7",
+      "destination": "/product-guide/saved-dashboards",
+      "permanent": true
+    },
+    {
+      "source": "/untitled-page-8",
+      "destination": "/product-guide/billing",
+      "permanent": true
+    },
+    {
+      "source": "/untitled-page-9",
+      "destination": "/product-guide/payment-accounts",
+      "permanent": true
+    },
+    {
+      "source": "/untitled-page-10",
+      "destination": "/product-guide/manage-users",
+      "permanent": true
+    },
+    {
+      "source": "/untitled-page-11",
+      "destination": "/product-guide/content-templates",
+      "permanent": true
+    }
+  ]
 }
